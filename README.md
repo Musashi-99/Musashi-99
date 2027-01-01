@@ -193,14 +193,20 @@ AWS · Vercel
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Musashi-99&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musashi-99&layout=compact&theme=midnight-purple&hide_border=true" alt="Most used languages"/>
+<img width="95%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=github_dark"
+alt="GitHub Profile Summary"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak"/>
+<img width="48%"
+src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true"
+alt="GitHub Contribution Streak"/>
 
-<img src="https://komarev.com/ghpvc/?username=Musashi-99&style=for-the-badge&color=8b5cf6" alt="Profile views"/>
+<img width="48%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musashi-99&theme=github_dark"
+alt="Languages by Repository"/>
 
 </div>
+
 
 ---
 
