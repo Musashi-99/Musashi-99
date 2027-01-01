@@ -13,6 +13,10 @@
 
 </div>
 
+<div align="center">
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/stats.svg" width="680" alt="At a glance: 1st place ZSI Digha hackathon, IIT Hyderabad research internship, 4 internships plus 1 incoming, 9 featured projects"/></a>
+</div>
+
 <h2 align="center">About Me</h2>
 <p align="center">B.Tech <b>Cybersecurity</b> student at <b>University of Engineering &amp; Management, Kolkata</b> (2025-2029).<br/>I build practical software and apply <b>ML, data science and geospatial technology</b> to real-world problems.<br/><b>Open to</b> research internships, engineering internships and collaborations.</p>
 
@@ -20,15 +24,13 @@
 <div align="center">
 
 <b>Languages</b><br/>
-<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,java&theme=dark" alt="py, c, cpp, ts, js, java"/></a><br/>
-<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/SQL-231546?style=for-the-badge" alt="SQL"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,java&theme=dark" alt="py, c, cpp, ts, js, java"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="assets/tile-sql.svg" width="48" alt="SQL"/></a>
 
 <b>Web and Backend</b><br/>
 <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css&theme=dark" alt="react, nextjs, nodejs, express, fastapi, html, css"/></a>
 
 <b>AI, ML and Data</b><br/>
-<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="sklearn, tensorflow, pytorch"/></a><br/>
-<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/Pandas-231546?style=for-the-badge&logo=pandas&logoColor=c4b5fd" alt="Pandas"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/NumPy-231546?style=for-the-badge&logo=numpy&logoColor=c4b5fd" alt="NumPy"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/XGBoost-231546?style=for-the-badge" alt="XGBoost"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/SHAP-231546?style=for-the-badge" alt="SHAP"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="sklearn, tensorflow, pytorch"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="assets/tile-data.svg" width="219" alt="Pandas, NumPy, XGBoost, SHAP"/></a>
 
 <b>Databases and Tools</b><br/>
 <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,docker,linux&theme=dark" alt="postgres, mongodb, sqlite, git, github, docker, linux"/></a>
@@ -40,14 +42,14 @@
 
 <h2 align="center">Research Interests</h2>
 <div align="center">
-<a href="https://github.com/Musashi-99?tab=repositories"><img src="assets/interests.svg" width="600" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="assets/interests.svg" width="680" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/></a>
 </div>
 
 <h2 align="center">Featured Projects</h2>
 <p align="center"><i>Tap a card to open the repository, demo or portfolio.</i></p>
 
 <div align="center">
-<a href="https://github.com/orbito-hq/samudrasutra-zsi"><img src="assets/card-samudra.svg" width="338" alt="Samudra Sutra, marine biodiversity platform, 1st place ZSI hackathon"/></a>
+<a href="https://github.com/orbito-hq/samudrasutra-zsi"><img src="assets/card-samudra.svg" width="680" alt="Samudra Sutra, marine biodiversity platform, 1st place ZSI hackathon"/></a>
 <a href="https://github.com/Musashi-99/vansanchar-"><img src="assets/card-vanasanchar.svg" width="338" alt="VanaSanchar wildlife coexistence prototype"/></a>
 <a href="https://github.com/Musashi-99/SwadeshKariger"><img src="assets/card-swadesh.svg" width="338" alt="Swadesh Karigar artisan platform prototype"/></a>
 <a href="https://github.com/Musashi-99/sme-credit-risk-engine-krrish"><img src="assets/card-credit.svg" width="338" alt="SME Credit Risk Engine"/></a>
@@ -94,7 +96,7 @@
 
 <h2 align="center">Professional Experience</h2>
 <div align="center">
-<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/experience.svg" width="600" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/></a>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/experience.svg" width="680" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/></a>
 </div>
 
 <details>
@@ -109,24 +111,24 @@
 
 <h2 align="center">Leadership and Community</h2>
 <div align="center">
-<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/leadership.svg" width="600" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/></a>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/leadership.svg" width="680" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/></a>
 </div>
 
 <h2 align="center">Hackathons and Achievements</h2>
 <div align="center">
-<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/achievements.svg" width="600" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/></a>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/achievements.svg" width="680" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/></a>
 </div>
 
 <h2 align="center">Certifications</h2>
 <div align="center">
-<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/certifications.svg" width="600" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/></a>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/certifications.svg" width="680" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/></a>
 </div>
 
 <h2 align="center">GitHub Activity</h2>
 <div align="center">
-<a href="https://github.com/Musashi-99?tab=repositories"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=tokyonight" alt="GitHub profile summary"/></a>
-<a href="https://github.com/Musashi-99?tab=repositories"><img width="48%" src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak"/></a>
-<a href="https://github.com/Musashi-99?tab=repositories"><img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musashi-99&theme=tokyonight" alt="Languages by repository"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="680" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=tokyonight" alt="GitHub profile summary"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="400" src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="268" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musashi-99&theme=tokyonight" alt="Languages by repository"/></a>
 </div>
 
 <h2 align="center">Let's Connect</h2>
