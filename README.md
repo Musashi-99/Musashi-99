@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="assets/krrish-pixel-banner.png" alt="Krrish Kumar — Software Engineer, AI/ML and Cybersecurity" width="100%" />
-
+<img src="krrish-pixel-banner.png" alt="Krrish Kumar — Software Engineer, AI/ML and Cybersecurity" width="100%" />
 <br/>
 
 <a href="https://github.com/Musashi-99"><img src="https://img.shields.io/badge/GitHub-Musashi--99-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
