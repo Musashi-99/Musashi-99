@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="krrish-pixel-banner.png" width="100%" alt="Krrish Kumar: Software Engineer, AI/ML, Cybersecurity"/>
+<a href="https://krrish-portfolio-iota.vercel.app/"><img src="krrish-pixel-banner.png" width="100%" alt="Krrish Kumar: Software Engineer, AI/ML, Cybersecurity"/></a>
 
 <h1>Krrish Kumar</h1>
 <h3>Software Engineer | AI/ML | Cybersecurity | Research &amp; Development</h3>
@@ -20,27 +20,27 @@
 <div align="center">
 
 <b>Languages</b><br/>
-<img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,java&theme=dark" alt="py, c, cpp, ts, js, java"/><br/>
-<img src="https://img.shields.io/badge/SQL-231546?style=for-the-badge" alt="SQL"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,java&theme=dark" alt="py, c, cpp, ts, js, java"/></a><br/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/SQL-231546?style=for-the-badge" alt="SQL"/></a>
 
 <b>Web and Backend</b><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css&theme=dark" alt="react, nextjs, nodejs, express, fastapi, html, css"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,html,css&theme=dark" alt="react, nextjs, nodejs, express, fastapi, html, css"/></a>
 
 <b>AI, ML and Data</b><br/>
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="sklearn, tensorflow, pytorch"/><br/>
-<img src="https://img.shields.io/badge/Pandas-231546?style=for-the-badge&logo=pandas&logoColor=c4b5fd" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-231546?style=for-the-badge&logo=numpy&logoColor=c4b5fd" alt="NumPy"/> <img src="https://img.shields.io/badge/XGBoost-231546?style=for-the-badge" alt="XGBoost"/> <img src="https://img.shields.io/badge/SHAP-231546?style=for-the-badge" alt="SHAP"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="sklearn, tensorflow, pytorch"/></a><br/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/Pandas-231546?style=for-the-badge&logo=pandas&logoColor=c4b5fd" alt="Pandas"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/NumPy-231546?style=for-the-badge&logo=numpy&logoColor=c4b5fd" alt="NumPy"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/XGBoost-231546?style=for-the-badge" alt="XGBoost"/></a> <a href="https://github.com/Musashi-99?tab=repositories"><img src="https://img.shields.io/badge/SHAP-231546?style=for-the-badge" alt="SHAP"/></a>
 
 <b>Databases and Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,docker,linux&theme=dark" alt="postgres, mongodb, sqlite, git, github, docker, linux"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,docker,linux&theme=dark" alt="postgres, mongodb, sqlite, git, github, docker, linux"/></a>
 
 <b>Cloud and Platforms</b><br/>
-<img src="https://skillicons.dev/icons?i=aws,vercel&theme=dark" alt="aws, vercel"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="https://skillicons.dev/icons?i=aws,vercel&theme=dark" alt="aws, vercel"/></a>
 
 </div>
 
 <h2 align="center">Research Interests</h2>
 <div align="center">
-<img src="assets/interests.svg" width="600" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img src="assets/interests.svg" width="600" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/></a>
 </div>
 
 <h2 align="center">Featured Projects</h2>
@@ -77,7 +77,7 @@
 
 <h2 align="center">Research Experience</h2>
 <div align="center">
-<img src="assets/research.svg" width="600" alt="Research Intern, Climate Data Analytics and ML, IIT Hyderabad, June to August 2026"/>
+<picture><img src="assets/research.svg" width="600" alt="Research Intern, Climate Data Analytics and ML, IIT Hyderabad, June to August 2026"/></picture>
 </div>
 
 <details>
@@ -94,7 +94,7 @@
 
 <h2 align="center">Professional Experience</h2>
 <div align="center">
-<img src="assets/experience.svg" width="600" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/experience.svg" width="600" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/></a>
 </div>
 
 <details>
@@ -109,24 +109,24 @@
 
 <h2 align="center">Leadership and Community</h2>
 <div align="center">
-<img src="assets/leadership.svg" width="600" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/leadership.svg" width="600" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/></a>
 </div>
 
 <h2 align="center">Hackathons and Achievements</h2>
 <div align="center">
-<img src="assets/achievements.svg" width="600" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/achievements.svg" width="600" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/></a>
 </div>
 
 <h2 align="center">Certifications</h2>
 <div align="center">
-<img src="assets/certifications.svg" width="600" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/>
+<a href="https://linkedin.com/in/krrishbuilds"><img src="assets/certifications.svg" width="600" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/></a>
 </div>
 
 <h2 align="center">GitHub Activity</h2>
 <div align="center">
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=tokyonight" alt="GitHub profile summary"/>
-<img width="48%" src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak"/>
-<img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musashi-99&theme=tokyonight" alt="Languages by repository"/>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=tokyonight" alt="GitHub profile summary"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="48%" src="https://streak-stats.demolab.com?user=Musashi-99&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak"/></a>
+<a href="https://github.com/Musashi-99?tab=repositories"><img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musashi-99&theme=tokyonight" alt="Languages by repository"/></a>
 </div>
 
 <h2 align="center">Let's Connect</h2>
@@ -138,7 +138,7 @@ Research in applied ML, environmental data, geospatial systems or security? I wo
 <a href="https://linkedin.com/in/krrishbuilds"><img src="https://img.shields.io/badge/LinkedIn-krrishbuilds-5B21B6?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="https://krrish-portfolio-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=Musashi-99&color=7c3aed&style=flat-square&label=Profile+views" alt="Profile views"/>
+<picture><img src="https://komarev.com/ghpvc/?username=Musashi-99&color=7c3aed&style=flat-square&label=Profile+views" alt="Profile views"/></picture>
 
 <b>Build. Learn. Innovate. Repeat.</b>
 </div>
