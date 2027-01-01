@@ -40,7 +40,7 @@
 
 <h2 align="center">Research Interests</h2>
 <div align="center">
-<img src="assets/interests.svg" width="100%" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/>
+<img src="assets/interests.svg" width="600" alt="Research interests: applied ML, climate data, GIS, wildlife technology, cybersecurity, decision systems, IoT and drones, backend, AI applications"/>
 </div>
 
 <h2 align="center">Featured Projects</h2>
@@ -55,7 +55,7 @@
 <a href="https://krrish-portfolio-iota.vercel.app/#projects"><img src="assets/card-neuromorph.svg" width="338" alt="NeuroMorph Engine"/></a>
 <a href="https://krrish-portfolio-iota.vercel.app/#projects"><img src="assets/card-orbito.svg" width="338" alt="ORBITO marketplace"/></a>
 <a href="https://krrish-portfolio-iota.vercel.app/#projects"><img src="assets/card-ecommerce.svg" width="338" alt="Ecommerce Platform"/></a>
-<a href="https://ai-knowledge-survey.netlify.app/"><img src="assets/card-survey.svg" width="338" alt="AI Knowledge Survey"/></a>
+<a href="https://krrish-portfolio-iota.vercel.app/#projects"><img src="assets/card-survey.svg" width="338" alt="AI Knowledge Survey"/></a>
 </div>
 
 <details>
@@ -71,13 +71,13 @@
 | [NeuroMorph Engine](https://krrish-portfolio-iota.vercel.app/#projects) | Hands-on, real-time 3D interaction | GPU particles, GLSL shaders, MediaPipe hand tracking |
 | [ORBITO](https://krrish-portfolio-iota.vercel.app/#projects) | Multi-category service marketplace. Role: Founder, Frontend Developer and Product Engineer | Next.js, 10+ pages, reusable components. Related repo: [platform site](https://github.com/Musashi-99/orbito) |
 | [Ecommerce Platform](https://krrish-portfolio-iota.vercel.app/#projects) | Accessible, mobile-first shopping UI | Next.js, React, Tailwind CSS, WCAG-oriented components |
-| [AI Knowledge Survey](https://ai-knowledge-survey.netlify.app/) | Low-friction survey collection | Multi-step React and Tailwind UI on Netlify |
+| [AI Knowledge Survey](https://krrish-portfolio-iota.vercel.app/#projects) | Low-friction survey collection | Multi-step React and Tailwind UI on Netlify |
 
 </details>
 
 <h2 align="center">Research Experience</h2>
 <div align="center">
-<img src="assets/research.svg" width="100%" alt="Research Intern, Climate Data Analytics and ML, IIT Hyderabad, June to August 2026"/>
+<img src="assets/research.svg" width="600" alt="Research Intern, Climate Data Analytics and ML, IIT Hyderabad, June to August 2026"/>
 </div>
 
 <details>
@@ -94,7 +94,7 @@
 
 <h2 align="center">Professional Experience</h2>
 <div align="center">
-<img src="assets/experience.svg" width="100%" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/>
+<img src="assets/experience.svg" width="600" alt="Experience timeline: Survey of India (incoming), Mizoram State Archives, Spiral Compute, IIT Hyderabad, Hrzworkz"/>
 </div>
 
 <details>
@@ -109,17 +109,17 @@
 
 <h2 align="center">Leadership and Community</h2>
 <div align="center">
-<img src="assets/leadership.svg" width="100%" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/>
+<img src="assets/leadership.svg" width="600" alt="AWS Builder Center Campus Ambassador, IEEE UEM Kolkata Departmental Chairperson, Toastmasters Treasurer, Endurance Sports Event Manager"/>
 </div>
 
 <h2 align="center">Hackathons and Achievements</h2>
 <div align="center">
-<img src="assets/achievements.svg" width="100%" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/>
+<img src="assets/achievements.svg" width="600" alt="1st ZSI Digha; Top 5 national ZSI Dehradun; 3rd IIFM BioHacks; 3rd ECG competition IIT ISM; Finalist IIT Kharagpur blockchain and IISER Kolkata; Top 25 IIT Delhi handloom; Top 9 Sanchalan; Top 30 CaseBlitz; Selected SIRIUS 2027"/>
 </div>
 
 <h2 align="center">Certifications</h2>
 <div align="center">
-<img src="assets/certifications.svg" width="100%" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/>
+<img src="assets/certifications.svg" width="600" alt="ISRO Bharatiya Antariksh Hackathon; E-Summit IIT ISM finalist; 3SVK Cloud Innovation top 200; HCL GUVI AI Impact; Deloitte Cyber simulation; Convolve 4.0 IIT Guwahati"/>
 </div>
 
 <h2 align="center">GitHub Activity</h2>
