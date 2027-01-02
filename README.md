@@ -5,10 +5,10 @@
 
 ## Let's Connect
 
-<a href="https://www.linkedin.com/in/krrishbuilds/"><img height="48" src="https://img.shields.io/badge/LinkedIn-00ff66?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="https://krrish-portfolio-iota.vercel.app/"><img height="48" src="https://img.shields.io/badge/Portfolio-07120b?style=for-the-badge&logo=vercel&logoColor=00ff66" alt="Portfolio"/></a>
-<a href="https://github.com/Musashi-99"><img height="48" src="https://img.shields.io/badge/GitHub-07120b?style=for-the-badge&logo=github&logoColor=00ff66" alt="GitHub"/></a>
-<a href="https://x.com/krrish_kuma_dev"><img height="48" src="https://img.shields.io/badge/X-07120b?style=for-the-badge&logo=x&logoColor=00ff66" alt="X"/></a>
+<a href="https://www.linkedin.com/in/krrishbuilds/"><img width="163" src="https://img.shields.io/badge/LinkedIn-00ff66?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://krrish-portfolio-iota.vercel.app/"><img width="214" src="https://img.shields.io/badge/Portfolio-07120b?style=for-the-badge&logo=vercel&logoColor=00ff66" alt="Portfolio"/></a>
+<a href="https://github.com/Musashi-99"><img width="172" src="https://img.shields.io/badge/GitHub-07120b?style=for-the-badge&logo=github&logoColor=00ff66" alt="GitHub"/></a>
+<a href="https://x.com/krrish_kuma_dev"><img width="93" src="https://img.shields.io/badge/X-07120b?style=for-the-badge&logo=x&logoColor=00ff66" alt="X"/></a>
 
 ## Live GitHub Signal
 
