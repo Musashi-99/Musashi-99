@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/Musashi-99"><img width="100%" src="assets/emerald-observatory-hero.png" alt="Emerald Signal Pixel Observatory"/></a>
-<a href="https://www.linkedin.com/in/krrishbuilds/"><img width="100%" src="assets/panels.svg" alt="Krrish Kumar, Technical Founder and Software Engineer. B.Tech Cybersecurity student at UEM Kolkata. Languages: Python, C, C++, TypeScript, JavaScript, Java, SQL. Experience at Spiral Compute, Mizoram State Archives, IIT Hyderabad, Hrzworkz and Survey of India (incoming). Hackathon awards, leadership and certifications."/></a>
+<picture><img width="100%" src="assets/emerald-observatory-hero.png" alt="Emerald Signal Pixel Observatory"/></picture>
+<picture><img width="100%" src="assets/panels-large.svg" alt="Krrish Kumar, Technical Founder and Software Engineer. B.Tech Cybersecurity student at UEM Kolkata. Languages: Python, C, C++, TypeScript, JavaScript, Java, SQL. Experience at Spiral Compute, Mizoram State Archives, IIT Hyderabad, Hrzworkz and Survey of India (incoming). Hackathon awards, leadership and certifications."/></picture>
 
 ## Let's Connect
 
@@ -12,13 +12,13 @@
 
 ## Live GitHub Signal
 
-<a href="https://github.com/Musashi-99"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=github_dark" alt="Live GitHub profile summary"/></a>
-<a href="https://github.com/Musashi-99"><img width="70%" src="https://streak-stats.demolab.com?user=Musashi-99&hide_border=true&background=07120b&ring=00ff66&fire=a5ff38&currStreakLabel=00ff66&sideLabels=d8fbe4&dates=9ac7a8&currStreakNum=ffffff&sideNums=ffffff" alt="Live GitHub contribution streak"/></a>
+<picture><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musashi-99&theme=github_dark" alt="Live GitHub profile summary"/></picture>
+<picture><img width="70%" src="https://streak-stats.demolab.com?user=Musashi-99&hide_border=true&background=07120b&ring=00ff66&fire=a5ff38&currStreakLabel=00ff66&sideLabels=d8fbe4&dates=9ac7a8&currStreakNum=ffffff&sideNums=ffffff" alt="Live GitHub contribution streak"/></picture>
 
-<a href="https://github.com/Musashi-99"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Musashi-99&bg_color=07120b&color=d8fbe4&line=00ff66&point=a5ff38&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Live GitHub contribution graph"/></a>
+<picture><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Musashi-99&bg_color=07120b&color=d8fbe4&line=00ff66&point=a5ff38&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Live GitHub contribution graph"/></picture>
 
 <sub>Live cards come from third-party services and may be cached.</sub>
 
-<a href="https://github.com/Musashi-99"><img width="100%" src="assets/emerald-terminal-footer.png" alt="Terminal footer: git push origin main"/></a>
+<picture><img width="100%" src="assets/emerald-terminal-footer.png" alt="Terminal footer: git push origin main"/></picture>
 
 </div>
