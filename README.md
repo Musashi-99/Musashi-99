@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="assets/emerald-observatory-hero.png" width="100%" alt="Emerald Signal Pixel Observatory"/>
 <img src="assets/panels.svg" width="100%" alt="Krrish Kumar, Technical Founder and Software Engineer. B.Tech Cybersecurity student at UEM Kolkata. Languages: Python, C, C++, TypeScript, JavaScript, Java, SQL. Experience at Spiral Compute, Mizoram State Archives, IIT Hyderabad, Hrzworkz and Survey of India (incoming). Hackathon awards, leadership and certifications."/>
 
 ## Live GitHub Signal
@@ -17,5 +18,8 @@
 <a href="https://www.linkedin.com/in/krrishbuilds/"><img src="https://img.shields.io/badge/LinkedIn-07120b?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="https://krrish-portfolio-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-07120b?style=for-the-badge&logo=vercel&logoColor=00ff66" alt="Portfolio"/></a>
 <a href="https://x.com/krrish_kuma_dev"><img src="https://img.shields.io/badge/X-07120b?style=for-the-badge&logo=x&logoColor=00ff66" alt="X"/></a>
+
+<img src="assets/emerald-terminal-footer.png" width="100%" alt="Terminal footer: git push origin main"/>
+
 
 </div>
