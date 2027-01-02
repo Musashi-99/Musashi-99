@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture><img width="100%" src="assets/emerald-observatory-hero.png" alt="Emerald Signal Pixel Observatory"/></picture>
-<picture><img width="100%" src="assets/panels-large.svg" alt="Krrish Kumar, Technical Founder and Software Engineer. B.Tech Cybersecurity student at UEM Kolkata. Languages: Python, C, C++, TypeScript, JavaScript, Java, SQL. Experience at Spiral Compute, Mizoram State Archives, IIT Hyderabad, Hrzworkz and Survey of India (incoming). Hackathon awards, leadership and certifications."/></picture>
+<picture><img width="100%" src="assets/panels-readable.svg" alt="Krrish Kumar, Technical Founder and Software Engineer. B.Tech Cybersecurity student at UEM Kolkata. Languages: Python, C, C++, TypeScript, JavaScript, Java, SQL. Experience at Spiral Compute, Mizoram State Archives, IIT Hyderabad, Hrzworkz and Survey of India (incoming). Hackathon awards, leadership and certifications."/></picture>
 
 ## Let's Connect
 
